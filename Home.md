@@ -29,3 +29,4 @@ This is **bold** _italics_ **_Bolded Italics_**
 let jint = 5;
 let kint = 9;
 let mint = jint + kint;
+console.log mint;
